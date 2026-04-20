@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 30% 97%;
+    --foreground: 150 25% 12%;
+
+    --card: 40 25% 95%;
+    --card-foreground: 150 25% 12%;
+
+    --popover: 40 30% 97%;
+    --popover-foreground: 150 25% 12%;
+
+    --primary: 150 35% 25%;
+    --primary-foreground: 45 100% 96%;
+
+    --secondary: 42 85% 55%;
+    --secondary-foreground: 150 25% 12%;
+
+    --muted: 40 20% 92%;
+    --muted-foreground: 150 10% 45%;
+
+    --accent: 16 60% 50%;
+    --accent-foreground: 40 30% 97%;
+
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 40 20% 88%;
+    --input: 40 20% 88%;
+    --ring: 150 35% 25%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 150 25% 12%;
+    --sidebar-foreground: 40 25% 90%;
+    --sidebar-primary: 42 85% 55%;
+    --sidebar-primary-foreground: 150 25% 12%;
+    --sidebar-accent: 150 20% 18%;
+    --sidebar-accent-foreground: 40 25% 90%;
+    --sidebar-border: 150 15% 20%;
+    --sidebar-ring: 42 85% 55%;
+
+    /* Custom tokens */
+    --success: 150 50% 40%;
+    --success-foreground: 40 30% 97%;
+    --warning: 42 90% 50%;
+    --warning-foreground: 150 25% 12%;
+    --festival: 280 45% 50%;
+    --festival-foreground: 280 30% 96%;
+    --harvest: 42 85% 55%;
+    --earth: 16 60% 50%;
+
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .dark {
+    --background: 150 25% 8%;
+    --foreground: 40 25% 92%;
+    --card: 150 20% 12%;
+    --card-foreground: 40 25% 92%;
+    --popover: 150 20% 12%;
+    --popover-foreground: 40 25% 92%;
+    --primary: 42 85% 55%;
+    --primary-foreground: 150 25% 8%;
+    --secondary: 150 30% 20%;
+    --secondary-foreground: 40 25% 92%;
+    --muted: 150 15% 16%;
+    --muted-foreground: 40 15% 60%;
+    --accent: 16 60% 50%;
+    --accent-foreground: 40 30% 97%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 150 15% 20%;
+    --input: 150 15% 20%;
+    --ring: 42 85% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'DM Serif Display', serif;
+  }
+}
+
+@layer utilities {
+  .gradient-harvest {
+    background: linear-gradient(135deg, hsl(150 35% 25%), hsl(42 85% 55%));
+  }
+  .gradient-festival {
+    background: linear-gradient(135deg, hsl(280 45% 50%), hsl(16 60% 50%));
+  }
+  .gradient-earth {
+    background: linear-gradient(135deg, hsl(16 60% 50%), hsl(42 85% 55%));
+  }
+  .text-gradient-harvest {
+    background: linear-gradient(135deg, hsl(150 35% 25%), hsl(42 85% 55%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
